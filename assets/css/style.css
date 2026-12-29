@@ -253,7 +253,7 @@ textarea:focus,.field input:focus{border-color:var(--acc)}
 .i-emboss{position:absolute;top:12%;left:0;right:0;text-align:center;font-family:var(--serif);font-size:min(40vw,240px);letter-spacing:.06em;color:var(--emboss);text-shadow:0 1px 0 rgba(255,255,255,.06),0 -1px 0 rgba(0,0,0,.35);opacity:0;animation:fade 1.6s ease-out .2s both}
 @keyframes fade{to{opacity:1}}
 .i-logo{position:relative;width:min(250px,62vw);height:auto}
-.i-word{position:relative;display:flex;gap:.6em;font-family:var(--serif);font-size:22px}
+.i-word{position:relative;display:flex;direction:ltr;gap:.6em;font-family:var(--serif);font-size:22px}
 .i-word span{display:inline-block;animation:lt .55s ease-out both}
 .i-word span:nth-child(1){animation-delay:2.95s}.i-word span:nth-child(2){animation-delay:3.2s}.i-word span:nth-child(3){animation-delay:3.45s}.i-word span:nth-child(4){animation-delay:3.7s}
 @keyframes lt{from{opacity:0;transform:translateY(10px);letter-spacing:.6em}}

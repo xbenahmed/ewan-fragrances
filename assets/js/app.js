@@ -199,7 +199,7 @@
     $('#gifts').innerHTML = '<div class="g-card rv"><img src="' + IMG + 'hero-amber.webp" alt="" loading="lazy"><div class="b"><h2>' + t('giftsT') + '</h2><p>' + t('giftsP') + '</p>' +
       '<div class="btns"><a class="btn btn-wa" href="' + waLink(t('giftsWa')) + '" target="_blank" rel="noopener">' + I.wa + t('askWa') + '</a><a class="btn btn-call" href="' + telLink + '">' + I.phone + t('callNow') + '</a></div></div></div>';
     $('#contact').innerHTML =
-      '<div class="c-photo rv"><img src="' + IMG + 'dispensers.webp" alt="' + esc(lang === 'en' ? 'Ewan kiosk at South Hub on the Nile' : 'فرع إيوان في ساوث هاب على النيل') + '" loading="lazy" style="object-position:50% 40%"></div>' +
+      '<div class="c-photo rv"><img src="' + IMG + 'dispensers.webp" alt="' + esc(lang === 'en' ? 'Three Ewan perfumes hanging on red ribbons' : 'تلات عطور إيوان متعلقة بشرايط حمرا') + '" loading="lazy"></div>' +
       '<div class="c-card rv"><h2>' + t('branch') + '</h2><p>' + esc(L(S.address)) + '<br>' + esc(L(S.shipping)) + '</p>' +
       '<div class="btns"><a class="btn btn-wa" href="' + waLink(t('waHello')) + '" target="_blank" rel="noopener">' + I.wa + t('orderWa') + '</a>' +
       '<a class="btn btn-call" href="' + telLink + '">' + I.phone + t('callNow') + '</a></div>' +
