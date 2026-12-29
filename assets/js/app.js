@@ -177,10 +177,10 @@
   function heroHtml() {
     var sk = skinNow();
     var main = sk === 'night'
-      ? '<div class="hero-card night rv"><img src="' + IMG + 'hero-night.webp" alt="" fetchpriority="high"><img class="hc-bottle" src="' + IMG + 'b-rawnaq.webp" alt="' + esc(L({ ar: 'عطر رونق من إيوان', en: 'Rawnaq by Ewan' })) + '">'
+      ? '<div class="hero-card night rv"><img src="' + IMG + 'hero-night.webp" alt="' + esc(L({ ar: 'وردة كالا قدام اسم إيوان', en: 'A calla lily before the Ewan name' })) + '" fetchpriority="high">'
       : '<div class="hero-card rv"><img src="' + IMG + (sk === 'amber' ? 'hero-amber.webp' : 'hero-paper.webp') + '" alt="' + esc(sk === 'amber' ? L({ ar: 'تلات عطور إيوان وجد وهيبة ورحيق بشريطة حمرا', en: 'Three Ewan perfumes with a red ribbon' }) : L({ ar: 'شنطة إيوان السودا وتلات عطور وجد ورحيق وهيبة', en: 'Black Ewan bag with Wajd, Raheeq and Hayba' })) + '" fetchpriority="high">';
     main += '<div class="hero-pills"><span class="pill glass">' + t('shipping') + '</span></div>' + (sk === 'night' ? featured(byId.rawnaq, L({ ar: 'مستوحى من Burberry Her', en: 'Inspired by Burberry Her' })) : featured(byId.hayba)) + '</div>';
-    return main + '<div class="hero-side"><div class="side-card rv"><img src="' + IMG + 'rawnaq-scene.webp" alt="" loading="lazy">' + featured(byId.rawnaq, L({ ar: 'مستوحى من Burberry Her', en: 'Inspired by Burberry Her' })) + '</div>' +
+    return main + '<div class="hero-side"><div class="side-card rv">' + (sk === 'night' ? '<img src="' + IMG + 'hero-paper.webp" alt="" loading="lazy">' + featured(byId.hayba) : '<img src="' + IMG + 'rawnaq-scene.webp" alt="" loading="lazy">' + featured(byId.rawnaq, L({ ar: 'مستوحى من Burberry Her', en: 'Inspired by Burberry Her' }))) + '</div>' +
       '<div class="side-card rv"><img src="' + IMG + 'branch.webp" alt="" loading="lazy" style="object-position:50% 35%">' + featured(byId.athar, t('winter')) + '</div></div>';
   }
   function renderStatic() {
