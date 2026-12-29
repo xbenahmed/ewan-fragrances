@@ -1,5 +1,5 @@
 // Change this name on every release.
-const C='ewan-v1';
+const C='ewan-v2';
 const CORE=['./','index.html','manifest.webmanifest','assets/css/style.css','assets/js/data.js','assets/js/smart-search.js','assets/js/app.js','assets/js/pwa.js','assets/fonts/readex-pro-arabic.woff2','assets/fonts/readex-pro-latin.woff2','assets/icons/icon-192.png','assets/icons/favicon-32.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(CORE.map(u=>new Request(u,{cache:'reload'})))))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith('ewan-')&&k!==C).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});

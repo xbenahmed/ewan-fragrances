@@ -312,7 +312,7 @@ footer svg{display:block}
 .inst-n svg{width:20px;height:20px}
 
 /* hero */
-.hero-card .hc-bottle{position:absolute;left:50%;top:6%;height:52%;transform:translateX(-50%);filter:drop-shadow(0 18px 30px rgba(0,0,0,.55))}
+.hero-card .hc-bottle{position:absolute;left:50%;top:6%;height:52%;width:auto;max-width:70%;object-fit:contain;transform:translateX(-50%);filter:drop-shadow(0 18px 30px rgba(0,0,0,.55))}
 .hero-card.night{background:#0E0D0C}
 .feature .bt{width:46px;height:60px;object-fit:contain;flex:none;border-radius:0}
 .feature b{font-family:var(--disp);font-size:18px}
